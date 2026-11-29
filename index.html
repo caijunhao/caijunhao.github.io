@@ -52,6 +52,36 @@
       width: 75%;
     }
 
+    .profile-photo {
+      width: 11.6rem;
+      max-width: 100%;
+      margin-top: 6px;
+    }
+
+    .profile-photo img {
+      width: 100%;
+      height: auto;
+      aspect-ratio: 4 / 5;
+      object-fit: cover;
+      object-position: 15% center;
+    }
+
+    #publications a {
+      display: inline-block;
+      font-size: 20px;
+      margin-left: 1rem;
+      vertical-align: middle;
+      white-space: nowrap;
+    }
+
+    @media screen and (max-width: 768px) {
+      #publications a {
+        display: block;
+        width: fit-content;
+        margin: .35rem 0 0;
+      }
+    }
+
     @media screen and (min-width: 769px),
     print {
 
@@ -72,15 +102,14 @@
       <div class="columns">
         <div class="column is-2_5">
           <div class="sticky">
-            <figure class="image" style="width: 11.6rem; margin-top: 6px;">
-              <img src="images/caijunhao_20240823.jpg">
+            <figure class="image profile-photo">
+              <img src="images/caijunhao_hiking.jpg" width="1440" height="1080" alt="Junhao Cai hiking in the mountains">
             </figure>
             <div class="content">
               <h2 style="margin-top: 1em">Junhao CAI</h2>
               <p>
-                <b>Shanghai AI Lab</b><br />
-                Shanghai<br />
-                China
+                <b><a href="https://x2robot.com/en">X Square Robot</a></b><br />
+                Embodied AI Researcher
               </p>
             </div>
             <!-- social network icons -->
@@ -108,7 +137,7 @@
                 <li><a href="#intro">About Me</a></li>
                 <li><a href="#education">Education</a></li>
                 <li><a href="#experience">Experience</a></li>
-                <li><a href="#publications">Publications</a></li>
+                <li><a href="#publications">Selected Work</a></li>
                 <li><a href="#teaching">Teaching</a></li>
                 <li><a href="#services">Services</a></li>
                 <li><a href="#awards">Awards</a></li>
@@ -126,25 +155,21 @@
             <!--About Me-->
             <h2 id="intro">About Me</h2>
             <p>
-              I am a Researcher at <a href="https://www.shlab.org.cn">Shanghai AI Laboratory</a>, 
-              working on Vision-Language-Action (VLA) models for robotic manipulation and embodied intelligence. 
+              I am an embodied AI researcher at <a href="https://x2robot.com/en">X Square Robot</a>.
+              I was previously a researcher at <a href="https://www.shlab.org.cn">Shanghai AI Laboratory</a>
+              until July 2026.
               I received my Ph.D. from the 
               <a href="http://ri.ust.hk">Robotics Institute</a>, 
               <a href="https://www.ust.hk">The Hong Kong University of Science and Technology</a>, 
               where I was advised by 
               <a href="https://cqf.io/">Prof. Qifeng Chen</a> and 
               <a href="https://research.monash.edu/en/persons/michael-wang-2">Prof. Michael Yu Wang</a>. 
-              Here is my <a href="work/cv_caijunhao.pdf">CV</a>.
+              Here is my <a href="work/cv_caijunhao.pdf">CV (2024)</a>.
             </p>
             
             <p>
-              My research focuses on Vision-Language-Action (VLA) models and embodied intelligence for robotic manipulation. 
-              My work spans robotic perception, object pose and physical property estimation, and multimodal representation learning, 
-              with the goal of enabling robots to understand and interact with the physical world.
-              
-              Feel free to contact me via <a href="mailto:caijunhao@pjlab.org.cn">email</a>.
-            </p>
-            <p>
+              My current research focuses on embodied foundation model pretraining, embodied RSI, and robot-use agents.
+              Feel free to contact me via <a href="mailto:jcaiaq@connect.ust.hk">email</a>.
             </p>
 
             <!--Education-->
@@ -206,6 +231,22 @@
             <article class="columns">
               <div class="column is-3">
                 <figure class="image">
+                  <img src="images/work/x_square_robot.svg" class="img-logo" width="545" height="81" alt="X Square Robot">
+                </figure>
+              </div>
+              <div class="column">
+                <div class="content">
+                  <p>
+                    <b>Embodied AI Researcher</b> | <a href="https://x2robot.com/en">X Square Robot</a><br>
+                    Time: Jul 2026 – Present.
+                  </p>
+                </div>
+              </div>
+            </article>
+
+            <article class="columns">
+              <div class="column is-3">
+                <figure class="image">
                   <img src="images/work/shanghai_ai_lab.png" class="img-logo">
                 </figure>
               </div>
@@ -213,7 +254,7 @@
                 <div class="content">
                   <p>
                     <b>Researcher</b> | Embodied Intelligence Center, Shanghai AI Lab<br>
-                    Time: Aug 2025 - Now.
+                    Time: Aug 2025 – Jul 2026.
                   </p>
                 </div>
               </div>
@@ -289,18 +330,60 @@
               </div>
             </article>
 
-            <!--Publications-->
+            <!--Selected Work-->
             <h2 id="publications">
-              Selected Publications
-              <span style="font-size: 1rem;margin-left: 1rem;position: relative;bottom: .2rem;">
-                <a href="https://scholar.google.com/citations?user=GeSCNR4AAAAJ&hl=en" target="_blank"
-                  style="font-size: 20px;">
-                  [Google Scholar]
-                </a>
-              </span>
+              Selected Work
+              <a href="https://scholar.google.com/citations?user=GeSCNR4AAAAJ&hl=en" target="_blank" rel="noopener">
+                [Google Scholar]
+              </a>
             </h2>
 
-            <!--List of publications-->
+            <article class="columns">
+              <div class="column is-3">
+                <figure class="image">
+                  <img src="images/papers/wall-oss-1.0.webp" width="1920" height="1080"
+                    alt="Real-robot demonstration from WALL-OSS-1.0">
+                </figure>
+              </div>
+              <div class="column">
+                <div class="content">
+                  <p>
+                    <b>WALL-OSS-1.0: Understand More, Act Better</b><br>
+                    X Square Robot Team (<b>Colin Cai</b>, core contributor)<br>
+                    <i>Technical Blog, November 2026</i><br>
+                    A vision-language-action foundation model that learns vision, language, and robot actions through
+                    unified pretraining and performs zero-shot manipulation on real robots.<br>
+                    <a href="https://x2robot.com/en/blog/wall-oss-1" target="_blank" rel="noopener">[Technical Blog]</a>
+                  </p>
+                </div>
+              </div>
+            </article>
+
+            <article class="columns">
+              <div class="column is-3">
+                <figure class="image">
+                  <img src="images/papers/InternVLA-A1.5.png" width="800" height="515"
+                    alt="InternVLA-A1.5 overview showing vision-language understanding, latent foresight, and action generation">
+                </figure>
+              </div>
+              <div class="column">
+                <div class="content">
+                  <p>
+                    <b>InternVLA-A1.5: Unifying Understanding, Latent Foresight, and Action for Compositional Generalization</b><br>
+                    Haoxiang Ma*, <b>Junhao Cai*</b>, Xiaoxu Xu*, Hao Li*, Yuyin Yang*, Yang Tian*, Jiafei Cao*,
+                    Hongrui Zhu, Zherui Qiu, Zhaxizhuoma, Yuqiang Yang, Jiaqi Peng, Xueyuan Wei, Yangkun Zhu,
+                    Jiahao Jiang, Xing Gao, Hanqing Wang, Feng Yuan, Kailin Li, Xueyue Zhu, Tai Wang, Yan Ding,
+                    Jiangmiao Pang, Jia Zeng, Jingjing Zhang, Bowen Zhou, Yao Mu, Chunhua Shen, Weinan Zhang†<br>
+                    <i>Preprint, 2026 (* Core contributors, † Corresponding author)</i><br>
+                    A robot policy that combines vision-language understanding, latent visual foresight, and continuous control.
+                    A pretrained video model provides foresight supervision during training.<br>
+                    <a href="https://arxiv.org/abs/2607.04988" target="_blank" rel="noopener">[Paper]</a>
+                    <a href="https://sage-physicalai.github.io/internvla-a15.github.io/" target="_blank" rel="noopener">[Project Page]</a>
+                    <a href="https://github.com/Sage-PhysicalAI/InternVLA-A-series" target="_blank" rel="noopener">[Code]</a>
+                  </p>
+                </div>
+              </div>
+            </article>
 
             <article class="columns">
               <div class="column is-3">
