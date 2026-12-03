@@ -1,706 +1,572 @@
 <!DOCTYPE html>
-<html>
+<html lang="en">
 
 <head>
   <meta charset="utf-8">
-  <meta http-equiv="X-UA-Compatible" content="IE=edge">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Junhao CAI</title>
-  <link href="css/bootstrap.css" rel='stylesheet' type='text/css' />
-  <link rel="shortcut icon" type="image/x-icon" href="images/leon.png">
-  <link href="https://fonts.googleapis.com/css?family=Open+Sans" rel="stylesheet">
-  <!-- Bulma Version 0.7.5-->
-  <link rel="stylesheet" href="https://unpkg.com/bulma@0.7.5/css/bulma.min.css" />
-  <link href='css/style.css?_t=20200916' rel='stylesheet' type='text/css'>
+  <title>Junhao Cai (Colin) | Embodied AI Researcher</title>
+  <link rel="icon" href="images/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="css/style.css">
   <script defer src="font-awesome/js/brands.min.js"></script>
   <script defer src="font-awesome/js/regular.min.js"></script>
   <script defer src="font-awesome/js/fontawesome.min.js"></script>
-  <style>
-    .red {
-      color: rgb(238, 76, 44);
-      font-style: normal;
-    }
-
-    .blue {
-      color: rgb(238, 76, 44);
-      font-style: normal;
-    }
-
-    #intro {
-      margin-top: 0em !important;
-    }
-
-    .content h3 {
-      margin-bottom: 1em !important;
-      margin-top: 2em !important;
-    }
-
-    .content figure {
-      width: 90%;
-      display: flex;
-      align-items: center;
-      overflow: hidden;
-      margin-left: auto !important;
-      margin-right: auto !important;
-    }
-
-    .columns:not(:last-child) {
-      margin-bottom: 1.75rem !important;
-    }
-
-    #sidebar {
-      width: 75%;
-    }
-
-    .profile-photo {
-      width: 11.6rem;
-      max-width: 100%;
-      margin-top: 6px;
-    }
-
-    .profile-photo img {
-      width: 100%;
-      height: auto;
-      aspect-ratio: 4 / 5;
-      object-fit: cover;
-      object-position: 15% center;
-    }
-
-    .img-logo.shlab-logo {
-      width: 100%;
-      filter: invert(1);
-    }
-
-    #publications a {
-      display: inline-block;
-      font-size: 20px;
-      margin-left: 1rem;
-      vertical-align: middle;
-      white-space: nowrap;
-    }
-
-    @media screen and (max-width: 768px) {
-      #publications a {
-        display: block;
-        width: fit-content;
-        margin: .35rem 0 0;
-      }
-    }
-
-    @media screen and (min-width: 769px),
-    print {
-
-      .column.is-2_5,
-      .column.is-2-tablet {
-        flex: none;
-        width: 20%;
-      }
-    }
-  </style>
-  <script src="https://code.jquery.com/jquery-3.1.1.min.js" crossorigin="anonymous"></script>
 </head>
 
 
 <body>
-  <section class="section">
-    <div class="container">
-      <div class="columns">
-        <div class="column is-2_5">
-          <div class="sticky">
-            <figure class="image profile-photo">
-              <img src="images/caijunhao_hiking.jpg" width="1440" height="1080" alt="Junhao Cai hiking in the mountains">
-            </figure>
-            <div class="content">
-              <h2 style="margin-top: 1em">Junhao CAI</h2>
-              <p>
-                <b><a href="https://x2robot.com/en">X Square Robot</a></b><br />
-                Embodied AI Researcher
-              </p>
-            </div>
-            <!-- social network icons -->
-            <div class="social">
-              <a href="https://github.com/caijunhao" target="_blank">
-                <span class="fab fa-github fa-2x" style="display:inline; text-decoration: none; color: #4a4a4a;"></span>
-              </a>
-              <a href="https://scholar.google.com/citations?user=GeSCNR4AAAAJ&hl=en" target="_blank">
-                <span class="fab fa-google fa-2x"
-                  style="display:inline; text-decoration: none; color: #4a4a4a; margin-left: 15px"></span>
-              </a>
-              <!-- <a href="https://www.linkedin.com/in/%E4%BF%8A%E6%B5%A9-%E8%94%A1-561674229/" target="_blank">
-                <span class="fab fa-linkedin fa-2x" style="display:inline; text-decoration: none; color: #4a4a4a; margin-left: 15px"></span>
-              </a> -->
-              <a href="mailto:jcaiaq@connect.ust.hk" target="_blank">
-                <span class="fa-regular fa-envelope fa-2x"
-                  style="display:inline; text-decoration: none; color: #4a4a4a; margin-left: 15px"></span>
-              </a>
-            </div>
-
-
-            <div id="sidebar" class="menu sticky is-hidden-mobile">
-              <p class="menu-label"><b>Quick Links</b></p>
-              <ul class="menu-list">
-                <li><a href="#intro">About Me</a></li>
-                <li><a href="#experience">Experience</a></li>
-                <li><a href="#education">Education</a></li>
-                <li><a href="#publications">Selected Work</a></li>
-                <li><a href="#teaching">Teaching</a></li>
-                <li><a href="#services">Services</a></li>
-                <li><a href="#awards">Awards</a></li>
-              </ul>
-            </div>
+  <div class="page">
+    <div class="site-layout">
+      <aside class="sidebar" aria-label="Profile">
+        <div class="profile">
+          <figure class="profile-photo">
+            <img src="images/caijunhao_hiking.jpg" width="1440" height="1080" alt="Junhao Cai hiking in the mountains">
+          </figure>
+          <h1>Junhao Cai</h1>
+          <p>
+            <b><a href="https://x2robot.com/en">X Square Robot</a></b><br>
+            Embodied AI Researcher
+          </p>
+          <div class="social">
+            <a href="https://github.com/caijunhao" target="_blank" rel="noopener" aria-label="GitHub">
+              <span class="fab fa-github fa-2x" aria-hidden="true"></span>
+            </a>
+            <a href="https://scholar.google.com/citations?user=GeSCNR4AAAAJ&amp;hl=en" target="_blank" rel="noopener"
+              aria-label="Google Scholar">
+              <span class="fab fa-google fa-2x" aria-hidden="true"></span>
+            </a>
+            <a href="mailto:jcaiaq@connect.ust.hk" aria-label="Email">
+              <span class="fa-regular fa-envelope fa-2x" aria-hidden="true"></span>
+            </a>
           </div>
-
-
-
+          <nav id="sidebar" aria-label="Quick Links">
+            <p class="menu-label">Quick Links</p>
+            <ul class="menu-list">
+              <li><a href="#intro">About Me</a></li>
+              <li><a href="#experience">Experience</a></li>
+              <li><a href="#education">Education</a></li>
+              <li><a href="#publications">Selected Work</a></li>
+              <li><a href="#teaching">Teaching</a></li>
+              <li><a href="#services">Services</a></li>
+              <li><a href="#awards">Awards</a></li>
+            </ul>
+          </nav>
         </div>
-        <div class="column right-panel">
-          <div class="content">
+      </aside>
+      <main class="right-panel">
+        <div class="content">
+          <!--About Me-->
+          <h2 id="intro">About Me</h2>
+          <p>
+            I am Junhao Cai (Colin), an embodied AI researcher at <a href="https://x2robot.com/en">X Square Robot</a>.
+            I was previously a researcher at <a href="https://www.shlab.org.cn">Shanghai AI Laboratory</a>
+            until July 2026.
+            I received my Ph.D. from the
+            <a href="http://ri.ust.hk">Robotics Institute</a>,
+            <a href="https://www.ust.hk">The Hong Kong University of Science and Technology</a>,
+            where I was advised by
+            <a href="https://cqf.io/">Prof. Qifeng Chen</a> and
+            <a href="https://research.monash.edu/en/persons/michael-wang-2">Prof. Michael Yu Wang</a>.
+          </p>
 
+          <p>
+            My current research focuses on embodied foundation model pretraining, embodied RSI, and robot-use agents.
+            Feel free to contact me via <a href="mailto:jcaiaq@connect.ust.hk">email</a>.
+          </p>
 
-            <!--About Me-->
-            <h2 id="intro">About Me</h2>
-            <p>
-              I am an embodied AI researcher at <a href="https://x2robot.com/en">X Square Robot</a>.
-              I was previously a researcher at <a href="https://www.shlab.org.cn">Shanghai AI Laboratory</a>
-              until July 2026.
-              I received my Ph.D. from the 
-              <a href="http://ri.ust.hk">Robotics Institute</a>, 
-              <a href="https://www.ust.hk">The Hong Kong University of Science and Technology</a>, 
-              where I was advised by 
-              <a href="https://cqf.io/">Prof. Qifeng Chen</a> and 
-              <a href="https://research.monash.edu/en/persons/michael-wang-2">Prof. Michael Yu Wang</a>. 
-            </p>
-            
-            <p>
-              My current research focuses on embodied foundation model pretraining, embodied RSI, and robot-use agents.
-              Feel free to contact me via <a href="mailto:jcaiaq@connect.ust.hk">email</a>.
-            </p>
+          <!--Experience-->
+          <h2 id="experience">Experience</h2>
 
-            <!--Experience-->
-            <h2 id="experience" style="margin-bottom: 25px;">Experience</h2>
-
-            <article class="columns">
-              <div class="column is-3">
-                <figure class="image">
-                  <img src="images/work/x_square_robot.svg" class="img-logo" width="545" height="81" alt="X Square Robot">
-                </figure>
+          <article class="entry">
+            <div class="entry-media">
+              <figure>
+                <img src="images/work/x_square_robot.svg" class="img-logo" width="545" height="81" alt="X Square Robot">
+              </figure>
+            </div>
+            <div class="entry-text">
+              <div class="content">
+                <p>
+                  <b>Embodied AI Researcher</b> | <a href="https://x2robot.com/en">X Square Robot</a><br>
+                  Time: Jul 2026 – Present.
+                </p>
               </div>
-              <div class="column">
-                <div class="content">
+            </div>
+          </article>
+
+          <article class="entry">
+            <div class="entry-media">
+              <figure>
+                <img src="images/work/shanghai_ai_lab_website.png" class="img-logo shlab-logo"
+                  width="1015" height="119" alt="Shanghai Artificial Intelligence Laboratory">
+              </figure>
+            </div>
+            <div class="entry-text">
+              <div class="content">
+                <p>
+                  <b>Researcher</b> | Embodied Intelligence Center, <a href="https://www.shlab.org.cn">Shanghai AI Lab</a><br>
+                  Time: Aug 2025 – Jul 2026.
+                </p>
+              </div>
+            </div>
+          </article>
+
+          <article class="entry">
+            <div class="entry-media">
+              <figure>
+                <img src="images/work/shanghai_ai_lab_website.png" class="img-logo shlab-logo"
+                  width="1015" height="119" alt="Shanghai Artificial Intelligence Laboratory">
+              </figure>
+            </div>
+            <div class="entry-text">
+              <div class="content">
+                <p>
+                  <b>Research Intern</b> | Embodied Intelligence Center, <a href="https://www.shlab.org.cn">Shanghai AI Lab</a><br>
+                  Time: Jan 2025 - Jun 2025. Mentor: <a href="https://increase24.github.io/">Jia Zeng</a>.
+                </p>
+              </div>
+            </div>
+          </article>
+
+          <article class="entry">
+            <div class="entry-media">
+              <figure>
+                <img src="images/work/damo.png" class="img-logo">
+              </figure>
+            </div>
+            <div class="entry-text">
+              <div class="content">
+                <p>
+                  <b>Research Intern</b> | Applied Computer Vision Lab, Institute for Intelligent Computing,
+                  Alibaba<br>
+                  Time: Jun 2023 - Jun 2024. Mentor: <a href="https://hyshkust.github.io/">Yisheng He</a>, <a
+                    href="https://weihao-yuan.com/">Weihao Yuan</a>, and <a
+                    href="https://scholar.google.co.uk/citations?user=GHOQKCwAAAAJ&hl=en">Zilong Dong</a>.
+                </p>
+              </div>
+            </div>
+          </article>
+
+          <article class="entry">
+            <div class="entry-media">
+              <figure>
+                <img src="images/work/rapid_lab.png" class="img-logo">
+              </figure>
+            </div>
+            <div class="entry-text">
+              <div class="content">
+                <p>
+                  <b>Research Assistant</b> | RAPID Lab, Sun Yat-sen University<br>
+                  Time: Jul 2019 - Aug 2020. Supervisor:<a href="https://cse.sysu.edu.cn/content/2504"> Prof. Hui
+                    Cheng</a>
+                </p>
+              </div>
+            </div>
+          </article>
+
+          <article class="entry">
+            <div class="entry-media">
+              <figure>
+                <img src="images/work/sensetime_logo.png" class="img-logo">
+              </figure>
+            </div>
+            <div class="entry-text">
+              <div class="content">
+                <p>
+                  <b>Research Intern</b> | Robotic Group, Sensetime Group Limited<br>
+                  Time: Mar 2017 - Aug 2017. Mentor:<a
+                    href="https://scholar.google.com/citations?user=OvYYraEAAAAJ&hl=en"> Dr. Tao Zhou</a>, and <a
+                    href="https://zhzhanp.github.io/"> Dr. Zhanpeng Zhang</a>
+                </p>
+              </div>
+            </div>
+          </article>
+
+          <!--Education-->
+          <h2 id="education">Education</h2>
+          <article class="entry">
+            <div class="entry-media">
+              <figure>
+                <img src="images/edu/hkust.png" class="img-logo">
+              </figure>
+            </div>
+            <div class="entry-text">
+              <div class="content">
+                <p>
+                  <b>Ph.D.</b> | Robotics Institute, The Hong Kong University of Science and Technology<br>
+                  Time: Sep 2020 - May 2025. Supervisors: <a href="https://cqf.io/">Prof. Qifeng Chen</a> and <a
+                    href="https://research.monash.edu/en/persons/michael-wang-2">Prof. Michael Yu Wang</a>
+                </p>
+              </div>
+            </div>
+          </article>
+
+          <article class="entry">
+            <div class="entry-media">
+              <figure>
+                <img src="images/edu/sysu.png" class="img-logo">
+              </figure>
+            </div>
+            <div class="entry-text">
+              <div class="content">
+                <p>
+                  <b>M.Eng.</b> | Sun Yat-sen University<br>
+                  Time: Sep 2017 - July 2019. Supervisor: <a href="https://cse.sysu.edu.cn/content/2504">Prof. Hui
+                    Cheng</a>
+                </p>
+              </div>
+            </div>
+          </article>
+
+          <article class="entry">
+            <div class="entry-media">
+              <figure>
+                <img src="images/edu/scnu.png" class="img-logo">
+              </figure>
+            </div>
+            <div class="entry-text">
+              <div class="content">
+                <p>
+                  <b>Bachelor’s degree</b> | South China Normal University<br>
+                  Time: Sep 2013 - July 2017. Supervisor: <a href="http://gxb.scnu.edu.cn/a/20231016/1077.html">Prof.
+                    Yun Xue</a>
+                </p>
+              </div>
+            </div>
+          </article>
+
+          <!--Selected Work-->
+          <h2 id="publications">
+            Selected Work
+            <a href="https://scholar.google.com/citations?user=GeSCNR4AAAAJ&amp;hl=en" target="_blank" rel="noopener">
+              [Google Scholar]
+            </a>
+          </h2>
+
+          <article class="entry">
+            <div class="entry-media">
+              <figure>
+                <img src="images/papers/wall-oss-1.0.webp" width="1920" height="1080"
+                  alt="Real-robot demonstration from WALL-OSS-1.0">
+              </figure>
+            </div>
+            <div class="entry-text">
+              <div class="content">
+                <p>
+                  <b>WALL-OSS-1.0: Understand More, Act Better</b><br>
+                  X Square Robot Team (<b>Colin Cai</b>, core contributor)<br>
+                  <i>Technical Blog, November 2026</i><br>
+                  A vision-language-action foundation model that learns vision, language, and robot actions through
+                  unified pretraining and performs zero-shot manipulation on real robots.<br>
+                  <a href="https://x2robot.com/en/blog/wall-oss-1" target="_blank" rel="noopener">[Technical Blog]</a>
+                </p>
+              </div>
+            </div>
+          </article>
+
+          <article class="entry">
+            <div class="entry-media">
+              <figure>
+                <img src="images/papers/InternVLA-A1.5.png" width="800" height="515"
+                  alt="InternVLA-A1.5 overview showing vision-language understanding, latent foresight, and action generation">
+              </figure>
+            </div>
+            <div class="entry-text">
+              <div class="content">
+                <p>
+                  <b>InternVLA-A1.5: Unifying Understanding, Latent Foresight, and Action for Compositional Generalization</b>
+                </p>
+                <details class="authors">
+                  <summary><b>Junhao Cai</b> · Core contributor · Full author list</summary>
                   <p>
-                    <b>Embodied AI Researcher</b> | <a href="https://x2robot.com/en">X Square Robot</a><br>
-                    Time: Jul 2026 – Present.
-                  </p>
-                </div>
-              </div>
-            </article>
-
-            <article class="columns">
-              <div class="column is-3">
-                <figure class="image">
-                  <img src="images/work/shanghai_ai_lab_website.png" class="img-logo shlab-logo"
-                    width="1015" height="119" alt="Shanghai Artificial Intelligence Laboratory">
-                </figure>
-              </div>
-              <div class="column">
-                <div class="content">
-                  <p>
-                    <b>Researcher</b> | Embodied Intelligence Center, <a href="https://www.shlab.org.cn">Shanghai AI Lab</a><br>
-                    Time: Aug 2025 – Jul 2026.
-                  </p>
-                </div>
-              </div>
-            </article>
-
-            <article class="columns">
-              <div class="column is-3">
-                <figure class="image">
-                  <img src="images/work/shanghai_ai_lab_website.png" class="img-logo shlab-logo"
-                    width="1015" height="119" alt="Shanghai Artificial Intelligence Laboratory">
-                </figure>
-              </div>
-              <div class="column">
-                <div class="content">
-                  <p>
-                    <b>Research Intern</b> | Embodied Intelligence Center, <a href="https://www.shlab.org.cn">Shanghai AI Lab</a><br>
-                    Time: Jan 2025 - Jun 2025. Mentor: <a href="https://increase24.github.io/">Jia Zeng</a>.
-                  </p>
-                </div>
-              </div>
-            </article>
-
-            <article class="columns">
-              <div class="column is-3">
-                <figure class="image">
-                  <img src="images/work/damo.png" class="img-logo">
-                </figure>
-              </div>
-              <div class="column">
-                <div class="content">
-                  <p>
-                    <b>Research Intern</b> | Applied Computer Vision Lab, Institute for Intelligent Computing,
-                    Alibaba<br>
-                    Time: Jun 2023 - Jun 2024. Mentor: <a href="https://hyshkust.github.io/">Yisheng He</a>, <a
-                      href="https://weihao-yuan.com/">Weihao Yuan</a>, and <a
-                      href="https://scholar.google.co.uk/citations?user=GHOQKCwAAAAJ&hl=en">Zilong Dong</a>.
-                  </p>
-                </div>
-              </div>
-            </article>
-
-            <article class="columns">
-              <div class="column is-3">
-                <figure class="image">
-                  <img src="images/work/rapid_lab.png" class="img-logo">
-                </figure>
-              </div>
-              <div class="column">
-                <div class="content">
-                  <p>
-                    <b>Research Assistant</b> | RAPID Lab, Sun Yat-sen University<br>
-                    Time: Jul 2019 - Aug 2020. Supervisor:<a href="https://cse.sysu.edu.cn/content/2504"> Prof. Hui
-                      Cheng</a>
-                  </p>
-                </div>
-              </div>
-            </article>
-
-            <article class="columns">
-              <div class="column is-3">
-                <figure class="image">
-                  <img src="images/work/sensetime_logo.png" class="img-logo">
-                </figure>
-              </div>
-              <div class="column">
-                <div class="content">
-                  <p>
-                    <b>Research Intern</b> | Robotic Group, Sensetime Group Limited<br>
-                    Time: Mar 2017 - Aug 2017. Mentor:<a
-                      href="https://scholar.google.com/citations?user=OvYYraEAAAAJ&hl=en"> Dr. Tao Zhou</a>, and <a
-                      href="https://zhzhanp.github.io/"> Dr. Zhanpeng Zhang</a>
-                  </p>
-                </div>
-              </div>
-            </article>
-
-            <!--Education-->
-            <h2 id="education" style="margin-bottom: 25px;">Education</h2>
-            <article class="columns">
-              <div class="column is-3">
-                <figure class="image">
-                  <img src="images/edu/hkust.png" class="img-logo">
-                </figure>
-              </div>
-              <div class="column">
-                <div class="content">
-                  <p>
-                    <b>Ph.D.</b> | Robotics Institute, The Hong Kong University of Science and Technology<br>
-                    Time: Sep 2020 - May 2025. Supervisors: <a href="https://cqf.io/">Prof. Qifeng Chen</a> and <a
-                      href="https://research.monash.edu/en/persons/michael-wang-2">Prof. Michael Yu Wang</a>
-                  </p>
-                </div>
-              </div>
-            </article>
-
-            <article class="columns">
-              <div class="column is-3">
-                <figure class="image">
-                  <img src="images/edu/sysu.png" class="img-logo">
-                </figure>
-              </div>
-              <div class="column">
-                <div class="content">
-                  <p>
-                    <b>M.Eng.</b> | Sun Yat-sen University<br>
-                    Time: Sep 2017 - July 2019. Supervisor: <a href="https://cse.sysu.edu.cn/content/2504">Prof. Hui
-                      Cheng</a>
-                  </p>
-                </div>
-              </div>
-            </article>
-
-            <article class="columns">
-              <div class="column is-3">
-                <figure class="image">
-                  <img src="images/edu/scnu.png" class="img-logo">
-                </figure>
-              </div>
-              <div class="column">
-                <div class="content">
-                  <p>
-                    <b>Bachelor’s degree</b> | South China Normal University<br>
-                    Time: Sep 2013 - July 2017. Supervisor: <a href="http://gxb.scnu.edu.cn/a/20231016/1077.html">Prof.
-                      Yun Xue</a>
-                  </p>
-                </div>
-              </div>
-            </article>
-
-            <!--Selected Work-->
-            <h2 id="publications">
-              Selected Work
-              <a href="https://scholar.google.com/citations?user=GeSCNR4AAAAJ&hl=en" target="_blank" rel="noopener">
-                [Google Scholar]
-              </a>
-            </h2>
-
-            <article class="columns">
-              <div class="column is-3">
-                <figure class="image">
-                  <img src="images/papers/wall-oss-1.0.webp" width="1920" height="1080"
-                    alt="Real-robot demonstration from WALL-OSS-1.0">
-                </figure>
-              </div>
-              <div class="column">
-                <div class="content">
-                  <p>
-                    <b>WALL-OSS-1.0: Understand More, Act Better</b><br>
-                    X Square Robot Team (<b>Colin Cai</b>, core contributor)<br>
-                    <i>Technical Blog, November 2026</i><br>
-                    A vision-language-action foundation model that learns vision, language, and robot actions through
-                    unified pretraining and performs zero-shot manipulation on real robots.<br>
-                    <a href="https://x2robot.com/en/blog/wall-oss-1" target="_blank" rel="noopener">[Technical Blog]</a>
-                  </p>
-                </div>
-              </div>
-            </article>
-
-            <article class="columns">
-              <div class="column is-3">
-                <figure class="image">
-                  <img src="images/papers/InternVLA-A1.5.png" width="800" height="515"
-                    alt="InternVLA-A1.5 overview showing vision-language understanding, latent foresight, and action generation">
-                </figure>
-              </div>
-              <div class="column">
-                <div class="content">
-                  <p>
-                    <b>InternVLA-A1.5: Unifying Understanding, Latent Foresight, and Action for Compositional Generalization</b><br>
                     Haoxiang Ma*, <b>Junhao Cai*</b>, Xiaoxu Xu*, Hao Li*, Yuyin Yang*, Yang Tian*, Jiafei Cao*,
                     Hongrui Zhu, Zherui Qiu, Zhaxizhuoma, Yuqiang Yang, Jiaqi Peng, Xueyuan Wei, Yangkun Zhu,
                     Jiahao Jiang, Xing Gao, Hanqing Wang, Feng Yuan, Kailin Li, Xueyue Zhu, Tai Wang, Yan Ding,
                     Jiangmiao Pang, Jia Zeng, Jingjing Zhang, Bowen Zhou, Yao Mu, Chunhua Shen, Weinan Zhang†<br>
-                    <i>Preprint, 2026 (* Core contributors, † Corresponding author)</i><br>
-                    A robot policy that combines vision-language understanding, latent visual foresight, and continuous control.
-                    A pretrained video model provides foresight supervision during training.<br>
-                    <a href="https://arxiv.org/abs/2607.04988" target="_blank" rel="noopener">[Paper]</a>
-                    <a href="https://sage-physicalai.github.io/internvla-a15.github.io/" target="_blank" rel="noopener">[Project Page]</a>
-                    <a href="https://github.com/Sage-PhysicalAI/InternVLA-A-series" target="_blank" rel="noopener">[Code]</a>
+                    <i>* Core contributors, † Corresponding author</i>
                   </p>
-                </div>
+                </details>
+                <p>
+                  <i>Preprint, 2026</i><br>
+                  A robot policy that combines vision-language understanding, latent visual foresight, and continuous control.
+                  A pretrained video model provides foresight supervision during training.<br>
+                  <a href="https://arxiv.org/abs/2607.04988" target="_blank" rel="noopener">[Paper]</a>
+                  <a href="https://sage-physicalai.github.io/internvla-a15.github.io/" target="_blank" rel="noopener">[Project Page]</a>
+                  <a href="https://github.com/Sage-PhysicalAI/InternVLA-A-series" target="_blank" rel="noopener">[Code]</a>
+                </p>
               </div>
-            </article>
+            </div>
+          </article>
 
-            <article class="columns">
-              <div class="column is-3">
-                <figure class="image">
-                  <img src="images/papers/InternVLA-A1.png">
-                </figure>
-              </div>
-              <div class="column">
-                <div class="content">
+          <article class="entry">
+            <div class="entry-media">
+              <figure>
+                <img src="images/papers/InternVLA-A1.png">
+              </figure>
+            </div>
+            <div class="entry-text">
+              <div class="content">
+                <p>
+                  <b>InternVLA-A1: Unifying Understanding, Generation and Action for Robotic Manipulation</b>
+                </p>
+                <details class="authors">
+                  <summary><b>Junhao Cai</b> · Core contributor · Full author list</summary>
                   <p>
-                    <b>InternVLA-A1: Unifying Understanding, Generation and Action for Robotic Manipulation</b><br>
-                    <b>Junhao Cai</b>, Zetao Cai, Jiafei Cao, Yilun Chen, Zeyu He, Lei Jiang, Hang Li, Hengjie Li, Yang Li, Yufei Liu, Yanan Lu, Qi Lv, Haoxiang Ma, Jiangmiao Pang, Yu Qiao, Zherui Qiu, Yanqing Shen, Xu Shi, Yang Tian, Bolun Wang, Hanqing Wang, Jiaheng Wang, Tai Wang, Xueyuan Wei, Chao Wu, Yiman Xie, Boyang Xing, Yuqiang Yang, Yuyin Yang, Qiaojun Yu, Feng Yuan, Jia Zeng, Jingjing Zhang, Shenghan Zhang, Shi Zhang, Zhuoma Zhaxi, Bowen Zhou, Yuanzhen Zhou, Yunsong Zhou, Hongrui Zhu, Yangkun Zhu, Yuchen Zhu<br>
-                    <i> Preprint, 2026</i><br>
-                    <a href="https://arxiv.org/abs/2601.02456" target="_blank">[Paper]</a>
-                    <a href="https://internrobotics.github.io/internvla-a1.github.io" target="_blank">[Project Page]</a>
-                    <a href="https://github.com/InternRobotics/InternVLA-A1" target="_blank">[Github Page]</a>
+                    <b>Junhao Cai</b>, Zetao Cai, Jiafei Cao, Yilun Chen, Zeyu He, Lei Jiang, Hang Li, Hengjie Li,
+                    Yang Li, Yufei Liu, Yanan Lu, Qi Lv, Haoxiang Ma, Jiangmiao Pang, Yu Qiao, Zherui Qiu,
+                    Yanqing Shen, Xu Shi, Yang Tian, Bolun Wang, Hanqing Wang, Jiaheng Wang, Tai Wang, Xueyuan Wei,
+                    Chao Wu, Yiman Xie, Boyang Xing, Yuqiang Yang, Yuyin Yang, Qiaojun Yu, Feng Yuan, Jia Zeng,
+                    Jingjing Zhang, Shenghan Zhang, Shi Zhang, Zhuoma Zhaxi, Bowen Zhou, Yuanzhen Zhou, Yunsong Zhou, Hongrui Zhu,
+                    Yangkun Zhu, Yuchen Zhu<br>
+                    <i>The paper lists contributors alphabetically by surname.</i>
                   </p>
-                </div>
+                </details>
+                <p>
+                  <i> Preprint, 2026</i><br>
+                  <a href="https://arxiv.org/abs/2601.02456" target="_blank" rel="noopener">[Paper]</a>
+                  <a href="https://internrobotics.github.io/internvla-a1.github.io" target="_blank" rel="noopener">[Project Page]</a>
+                  <a href="https://github.com/InternRobotics/InternVLA-A1" target="_blank" rel="noopener">[Github Page]</a>
+                </p>
               </div>
-            </article>
+            </div>
+          </article>
 
-            <article class="columns">
-              <div class="column is-3">
-                <figure class="image">
-                  <img src="images/papers/interndata-a1.png">
-                </figure>
+          <article class="entry">
+            <div class="entry-media">
+              <figure>
+                <img src="images/papers/interndata-a1.png">
+              </figure>
+            </div>
+            <div class="entry-text">
+              <div class="content">
+                <p>
+                  <b>InternData-A1: Pioneering High-Fidelity Synthetic Data for Pre-training Generalist Policy</b><br>
+                  Yang Tian, Yuyin Yang, Yiman Xie, Zetao Cai, Xu Shi, Ning Gao, Hangxu Liu, Xuekun Jiang, Zherui Qiu, Feng Yuan, Yaping Li, Ping Wang, <b>Junhao Cai</b>, Jia Zeng, Hao Dong, Jiangmiao Pang<br>
+                  <i> Preprint, 2025</i><br>
+                  <a href="https://arxiv.org/abs/2511.16651" target="_blank" rel="noopener">[Paper]</a>
+                  <a href="https://internrobotics.github.io/interndata-a1.github.io/" target="_blank" rel="noopener">[Project Page]</a>
+                </p>
               </div>
-              <div class="column">
-                <div class="content">
-                  <p>
-                    <b>InternData-A1: Pioneering High-Fidelity Synthetic Data for Pre-training Generalist Policy</b><br>
-                    Yang Tian, Yuyin Yang, Yiman Xie, Zetao Cai, Xu Shi, Ning Gao, Hangxu Liu, Xuekun Jiang, Zherui Qiu, Feng Yuan, Yaping Li, Ping Wang, <b>Junhao Cai</b>, Jia Zeng, Hao Dong, Jiangmiao Pang<br>
-                    <i> Preprint, 2025</i><br>
-                    <a href="https://arxiv.org/abs/2511.16651" target="_blank">[Paper]</a>
-                    <a href="https://internrobotics.github.io/interndata-a1.github.io/" target="_blank">[Project Page]</a>
-                  </p>
-                </div>
-              </div>
-            </article>
+            </div>
+          </article>
 
-            <article class="columns">
-              <div class="column is-3">
-                <figure class="image">
-                  <img src="images/papers/gai_survey.png">
-                </figure>
+          <article class="entry">
+            <div class="entry-media">
+              <figure>
+                <img src="images/papers/gai_survey.png">
+              </figure>
+            </div>
+            <div class="entry-text">
+              <div class="content">
+                <p>
+                  <b>Generative Artificial Intelligence in Robotic Manipulation: A Survey</b><br>
+                  Kun Zhang, Peng Yun, Jun Cen, <b>Junhao Cai</b>, Didi Zhu, Hangjie Yuan, Chao Zhao, Tao Feng, Michael Yu Wang, Qifeng Chen, Jia Pan, Wei Zhang, Bo Yang, and Hua Chen<br>
+                  <i> Preprint, 2025</i><br>
+                  <a href="https://arxiv.org/abs/2503.03464" target="_blank" rel="noopener">[Paper]</a>
+                  <a href="https://github.com/GAI4Manipulation/AwesomeGAIManipulation" target="_blank" rel="noopener">[Github Page]</a>
+                </p>
               </div>
-              <div class="column">
-                <div class="content">
-                  <p>
-                    <b>Generative Artificial Intelligence in Robotic Manipulation: A Survey</b><br>
-                    Kun Zhang, Peng Yun, Jun Cen, <b>Junhao Cai</b>, Didi Zhu, Hangjie Yuan, Chao Zhao, Tao Feng, Michael Yu Wang, Qifeng Chen, Jia Pan, Wei Zhang, Bo Yang, and Hua Chen<br>
-                    <i> Preprint, 2025</i><br>
-                    <a href="https://arxiv.org/abs/2503.03464" target="_blank">[Paper]</a>
-                    <a href="https://github.com/GAI4Manipulation/AwesomeGAIManipulation" target="_blank">[Github Page]</a>
-                  </p>
-                </div>
-              </div>
-            </article>
-            
-            <article class="columns">
-              <div class="column is-3">
-                <figure class="image">
-                  <img src="images/papers/gic.png">
-                </figure>
-              </div>
-              <div class="column">
-                <div class="content">
-                  <p>
-                    <b>Gaussian-Informed Continuum for Physical Property Identification and Simulation</b><br>
-                    <b>Junhao Cai*</b>, Yuji Yang*, Weihao Yuan, Yisheng He, Zilong Dong, Liefeng Bo, Hui Cheng, and
-                    Qifeng Chen<br>
-                    <b><span style=color:#E02401>[NeurIPS 2024]</span></b><i> Conference on Neural Information Processing Systems,
-                      2024 </i><b><span style=color:#E02401>(Oral | Percentage: 0.46%)</span></b><br>
-                    <a href="https://arxiv.org/pdf/2406.14927" target="_blank">[Paper]</a>
-                    <a href="https://jukgei.github.io/project/gic/" target="_blank">[Project Page]</a>
-                  </p>
-                </div>
-              </div>
-            </article>
+            </div>
+          </article>
 
-            <article class="columns">
-              <div class="column is-3">
-                <figure class="image">
-                  <img src="images/papers/ov9d.jpg">
-                </figure>
+          <article class="entry">
+            <div class="entry-media">
+              <figure>
+                <img src="images/papers/gic.png">
+              </figure>
+            </div>
+            <div class="entry-text">
+              <div class="content">
+                <p>
+                  <b>Gaussian-Informed Continuum for Physical Property Identification and Simulation</b><br>
+                  <b>Junhao Cai*</b>, Yuji Yang*, Weihao Yuan, Yisheng He, Zilong Dong, Liefeng Bo, Hui Cheng, and
+                  Qifeng Chen<br>
+                  <b class="venue">NeurIPS 2024 (Oral)</b><br>
+                  <a href="https://arxiv.org/pdf/2406.14927" target="_blank" rel="noopener">[Paper]</a>
+                  <a href="https://jukgei.github.io/project/gic/" target="_blank" rel="noopener">[Project Page]</a>
+                </p>
               </div>
-              <div class="column">
-                <div class="content">
-                  <p>
-                    <b>Open-Vocabulary Category-Level Object Pose and Size Estimation</b><br>
-                    <b>Junhao Cai*</b>, Yisheng He*, Weihao Yuan, Siyu Zhu, Zilong Dong, Liefeng Bo, and Qifeng Chen<br>
-                    <b><span style=color:#E02401>[RA-L 2024]</span></b><i> IEEE Robotic and Automation Letter,
-                      2024</i><br>
-                    <a href="https://arxiv.org/abs/2403.12396" target="_blank">[Paper]</a>
-                    <a href="https://ov9d.github.io/" target="_blank">[Project Page]</a>
-                  </p>
-                </div>
-              </div>
-            </article>
+            </div>
+          </article>
 
-            <article class="columns">
-              <div class="column is-3">
-                <figure class="image">
-                  <img src="images/papers/vcpd.png">
-                </figure>
+          <article class="entry">
+            <div class="entry-media">
+              <figure>
+                <img src="images/papers/ov9d.jpg">
+              </figure>
+            </div>
+            <div class="entry-text">
+              <div class="content">
+                <p>
+                  <b>Open-Vocabulary Category-Level Object Pose and Size Estimation</b><br>
+                  <b>Junhao Cai*</b>, Yisheng He*, Weihao Yuan, Siyu Zhu, Zilong Dong, Liefeng Bo, and Qifeng Chen<br>
+                  <b class="venue">[RA-L 2024]</b><i> IEEE Robotic and Automation Letter,
+                    2024</i><br>
+                  <a href="https://arxiv.org/abs/2403.12396" target="_blank" rel="noopener">[Paper]</a>
+                  <a href="https://ov9d.github.io/" target="_blank" rel="noopener">[Project Page]</a>
+                </p>
               </div>
-              <div class="column">
-                <div class="content">
-                  <p>
-                    <b>Volumetric-based Contact Point Detection for 7-DoF Grasping</b><br>
-                    <b>Junhao Cai</b>, Jingcheng Su, Zida Zhou, Hui Cheng, Qifeng Chen, Michael Yu Wang<br>
-                    <b><span style=color:#E02401>[CoRL 2022]</span></b><i> Conference on Robot Learning, 2022</i><br>
-                    <a href="https://openreview.net/forum?id=SrSCqW4dq9" target="_blank">[Paper]</a>
-                    <a href="https://github.com/caijunhao/vcpd" target="_blank">[Code]</a>
-                  </p>
-                </div>
-              </div>
-            </article>
+            </div>
+          </article>
 
-            <article class="columns">
-              <div class="column is-3">
-                <figure class="image">
-                  <img src="images/papers/vpn.png">
-                </figure>
+          <article class="entry">
+            <div class="entry-media">
+              <figure>
+                <img src="images/papers/vcpd.png">
+              </figure>
+            </div>
+            <div class="entry-text">
+              <div class="content">
+                <p>
+                  <b>Volumetric-based Contact Point Detection for 7-DoF Grasping</b><br>
+                  <b>Junhao Cai</b>, Jingcheng Su, Zida Zhou, Hui Cheng, Qifeng Chen, Michael Yu Wang<br>
+                  <b class="venue">[CoRL 2022]</b><i> Conference on Robot Learning, 2022</i><br>
+                  <a href="https://openreview.net/forum?id=SrSCqW4dq9" target="_blank" rel="noopener">[Paper]</a>
+                  <a href="https://github.com/caijunhao/vcpd" target="_blank" rel="noopener">[Code]</a>
+                </p>
               </div>
-              <div class="column">
-                <div class="content">
-                  <p>
-                    <b>Real-Time Collision-Free Grasp Pose Detection With Geometry-Aware Refinement Using
-                      High-Resolution Volume</b><br>
-                    <b>Junhao Cai</b>, Jun Cen, Haokun Wang, Michael Yu Wang<br>
-                    <b><span style=color:#E02401>[RA-L with ICRA 2022]</span></b><i> IEEE Robotics and Automation
-                      Letters, 2022</i><br>
-                    <a href="https://ieeexplore.ieee.org/abstract/document/9681231" target="_blank">[Paper]</a>
-                    <a href=" https://sites.google.com/view/vpn-icra2022" target="_blank">[Project Page]</a>
-                  </p>
-                </div>
-              </div>
-            </article>
+            </div>
+          </article>
 
-            <article class="columns">
-              <div class="column is-3">
-                <figure class="image">
-                  <img src="images/papers/ccan.png">
-                </figure>
+          <article class="entry">
+            <div class="entry-media">
+              <figure>
+                <img src="images/papers/vpn.png">
+              </figure>
+            </div>
+            <div class="entry-text">
+              <div class="content">
+                <p>
+                  <b>Real-Time Collision-Free Grasp Pose Detection With Geometry-Aware Refinement Using
+                    High-Resolution Volume</b><br>
+                  <b>Junhao Cai</b>, Jun Cen, Haokun Wang, Michael Yu Wang<br>
+                  <b class="venue">[RA-L with ICRA 2022]</b><i> IEEE Robotics and Automation
+                    Letters, 2022</i><br>
+                  <a href="https://ieeexplore.ieee.org/abstract/document/9681231" target="_blank" rel="noopener">[Paper]</a>
+                  <a href=" https://sites.google.com/view/vpn-icra2022" target="_blank" rel="noopener">[Project Page]</a>
+                </p>
               </div>
-              <div class="column">
-                <div class="content">
-                  <p>
-                    <b>CCAN: Constraint Co-Attention Network for Instance Grasping</b><br>
-                    <b>Junhao Cai</b>, Xuefeng Tao, Hui Cheng, and Zhanpeng Zhang<br>
-                    <b><span style=color:#E02401>[ICRA 2020]</span></b><i> IEEE International Conference on Robotics and
-                      Automation, 2020</i><br>
-                    <a href="https://ieeexplore.ieee.org/document/9197182/" target="_blank">[Paper]</a>
-                  </p>
-                </div>
+            </div>
+          </article>
+
+          <article class="entry">
+            <div class="entry-media">
+              <figure>
+                <img src="images/papers/ccan.png">
+              </figure>
+            </div>
+            <div class="entry-text">
+              <div class="content">
+                <p>
+                  <b>CCAN: Constraint Co-Attention Network for Instance Grasping</b><br>
+                  <b>Junhao Cai</b>, Xuefeng Tao, Hui Cheng, and Zhanpeng Zhang<br>
+                  <b class="venue">[ICRA 2020]</b><i> IEEE International Conference on Robotics and
+                    Automation, 2020</i><br>
+                  <a href="https://ieeexplore.ieee.org/document/9197182/" target="_blank" rel="noopener">[Paper]</a>
+                </p>
               </div>
-            </article>
+            </div>
+          </article>
 
-            <article class="columns">
-              <div class="column is-3">
-                <figure class="image">
-                  <img src="images/papers/metagrasp.jpg">
-                </figure>
+          <article class="entry">
+            <div class="entry-media">
+              <figure>
+                <img src="images/papers/metagrasp.jpg">
+              </figure>
+            </div>
+            <div class="entry-text">
+              <div class="content">
+                <p>
+                  <b>MetaGrasp: Data Efficient Grasping by Affordance Interpreter Network</b><br>
+                  <b>Junhao Cai</b>, Hui Cheng, Zhanpeng Zhang, and Jingcheng Su<br>
+                  <b class="venue">[ICRA 2019]</b><i> IEEE International Conference on Robotics and
+                    Automation, 2019</i><br>
+                  <a href="https://arxiv.org/abs/1902.06554" target="_blank" rel="noopener">[Paper]</a>
+                  <a href="https://github.com/sysu-robotics-lab/MetaGrasp" target="_blank" rel="noopener">[Code]</a>
+                </p>
               </div>
-              <div class="column">
-                <div class="content">
-                  <p>
-                    <b>MetaGrasp: Data Efficient Grasping by Affordance Interpreter Network</b><br>
-                    <b>Junhao Cai</b>, Hui Cheng, Zhanpeng Zhang, and Jingcheng Su<br>
-                    <b><span style=color:#E02401>[ICRA 2019]</span></b><i> IEEE International Conference on Robotics and
-                      Automation, 2019</i><br>
-                    <a href="https://arxiv.org/abs/1902.06554" target="_blank">[Paper]</a>
-                    <a href="https://github.com/sysu-robotics-lab/MetaGrasp" target="_blank">[Code]</a>
-                  </p>
-                </div>
+            </div>
+          </article>
+
+          <article class="entry">
+            <div class="entry-media">
+              <figure>
+                <img src="images/papers/ICRA2018.jpg">
+              </figure>
+            </div>
+            <div class="entry-text">
+              <div class="content">
+                <p>
+                  <b>Fusing Object Context to Detect Functional Area for Cognitive Robots</b><br>
+                  Hui Cheng (Supervisor), <b>Junhao Cai</b>, Quande Liu, Zhanpeng Zhang, Kai Yang, Chen Change Loy,
+                  and Liang Lin<br>
+                  <b class="venue">[ICRA 2018]</b><i> IEEE International Conference on Real-time
+                    Computing and Robotics, 2018</i><br>
+                  <a href="https://ieeexplore.ieee.org/document/8460590" target="_blank" rel="noopener">[Paper]</a>
+                </p>
               </div>
-            </article>
+            </div>
+          </article>
 
-            <article class="columns">
-              <div class="column is-3">
-                <figure class="image">
-                  <img src="images/papers/ICRA2018.jpg">
-                </figure>
-              </div>
-              <div class="column">
-                <div class="content">
-                  <p>
-                    <b>Fusing Object Context to Detect Functional Area for Cognitive Robots</b><br>
-                    Hui Cheng (Supervisor), <b>Junhao Cai</b>, Quande Liu, Zhanpeng Zhang, Kai Yang, Chen Change Loy,
-                    and Liang Lin<br>
-                    <b><span style=color:#E02401>[ICRA 2018]</span></b><i> IEEE International Conference on Real-time
-                      Computing and Robotics, 2018</i><br>
-                    <a href="https://ieeexplore.ieee.org/document/8460590" target="_blank">[Paper]</a>
-                  </p>
-                </div>
-              </div>
-            </article>
+          <h2 id="teaching">Teaching</h2>
+          <ul>
+            <li>COMP 5214 – Advanced Deep Learning Architectures</li>
+            <li>COMP 4471 – Deep Learning in Computer Vision</li>
+            <li>EESM 5900V – <a href="https://cqf.io/EESM5900V/">Deep Learning for Vision and Multimodal Data</a>
+              (Teaching Assistant, Fall 2024)</li>
+          </ul>
 
-            <h2 id="teaching">Teaching</h2>
-            <ul>
-              <li>COMP 5214
-              <li>COMP 4471
-              <li>EESM 5900V
-            </ul>
+          <h2 id="services">Services</h2>
+          <ul>
+            <li>Conference and Journal Reviewer:
+              <br>&emsp;IEEE Robotics and Automation Letter (RA-L)
+              <br>&emsp;IEEE/CVF Computer Vision and Pattern Recognition Conference (CVPR)
+              <br>&emsp;Conference on Neural Information Processing Systems (NeurIPS)
+              <br>&emsp;International Conference on Learning Representations (ICLR)
+              <br>&emsp;IEEE/RAS International Conference on Robotics and Automation (ICRA)
+              <br>&emsp;IEEE/RAS International Conference on Intelligent Robots and Systems (IROS)
 
-            <h2 id="services">Services</h2>
-            <ul>
-              <li>Conference and Journal Reviewer:
-                <br>&emsp;IEEE Robotics and Automation Letter (RA-L)
-                <br>&emsp;IEEE/CVF Computer Vision and Pattern Recognition Conference (CVPR)
-                <br>&emsp;Conference on Neural Information Processing Systems (NeurIPS)
-                <br>&emsp;International Conference on Learning Representations (ICLR)
-                <br>&emsp;IEEE/RAS International Conference on Robotics and Automation (ICRA)
-                <br>&emsp;IEEE/RAS International Conference on Intelligent Robots and Systems (IROS)
+          </ul>
 
-            </ul>
-
-            <h2 id="awards">Awards</h2>
-            <ul>
-              <li>Research Travel Grant, HKUST, 2022.
-              <li>Postgraduate Studentship, 2020-2024, HKUST.
-              <li>Second Prize Scholarship, 2017-2018, SYSU. (Top 10%)
-              <li>First Prize Scholarship, 2015-2016, SCNU. (Top 2%)
-              <li>National Scholarship, 2015-2016, Ministry of Education. (Top 0.5%)
-            </ul>
-          </div>
+          <h2 id="awards">Awards</h2>
+          <ul>
+            <li>Research Travel Grant, HKUST, 2022.
+            <li>Postgraduate Studentship, 2020-2024, HKUST.
+            <li>Second Prize Scholarship, 2017-2018, SYSU. (Top 10%)
+            <li>First Prize Scholarship, 2015-2016, SCNU. (Top 2%)
+            <li>National Scholarship, 2015-2016, Ministry of Education. (Top 0.5%)
+          </ul>
         </div>
-      </div>
+      </main>
     </div>
-
-    <!-- ########## Tools: Visitor Locations Visualization ########## -->
-    <ul>
-      <script type='text/javascript' id='clustrmaps'
-        src='//cdn.clustrmaps.com/map_v2.js?cl=ffffff&w=300&t=tt&d=q0d01gH1c-DmwMMAVbFSc5mYU7sDtACsoQYELOzJXoc'></script>
-    </ul>
-
-    <!-- Footer -->
-    <footer class="container">
-      <br>
-      <hr>
-      <div class="row" style="text-align: center">
-        © 2024 Junhao CAI
-      </div>
-    </footer>
-  </section>
-
+    <footer class="site-footer">© 2024–2026 Junhao Cai</footer>
+  </div>
 
   <script>
+    const links = [...document.querySelectorAll('#sidebar a')];
+    const headings = links.map(link => document.getElementById(link.hash.slice(1)));
 
-    var $hashList = $('.menu-list a'), offsetList, maxScrollHeight;
+    function updateActiveSection() {
+      let current = 0;
+      for (const [index, heading] of headings.entries()) {
+        if (heading.getBoundingClientRect().top > 56) break;
+        current = index;
+      }
 
-    $('#sidebar').on('click', 'a', function () {
-      activate($(this))
-    });
+      const atBottom = window.scrollY > 0 &&
+        window.scrollY + window.innerHeight >= document.documentElement.scrollHeight - 2;
+      if (atBottom) current = links.length - 1;
 
-    $(window).on('resize', debounce(calculateBoundary, 300));
-
-    $(document).on('scroll', debounce(judgeScroll, 300));
-
-    calculateBoundary();
-    judgeScroll();
-
-    function calculateBoundary() {
-      offsetList = $hashList.map(function (idx, ele) {
-        return $(ele.hash).offset().top
+      links.forEach((link, index) => {
+        if (index === current) link.setAttribute('aria-current', 'location');
+        else link.removeAttribute('aria-current');
       });
-      maxScrollHeight = $(document).height() - $(window).height()
     }
 
-    function judgeScroll() {
-      var tps = $("html").scrollTop()
-        ? $("html").scrollTop()
-        : $("body").scrollTop(),
-        len = offsetList.length;
-      if (tps >= maxScrollHeight - 10) {
-        activate($hashList.eq(len - 1));
-        return
-      }
-      for (var i = 0; i < len; i++) {
-        if (tps + 50 < offsetList[i]) {
-          activate($hashList.eq(Math.max(0, i - 1)));
-          return
-        }
-      }
-    }
-
-    function activate(ele) {
-      $hashList.removeClass('is-active');
-      ele.addClass('is-active');
-    }
-
-    function debounce(fn, delay) {
-      var timeout = null;
-      return function () {
-        var args = arguments;
-        var context = this;
-        if (!timeout) {
-          timeout = setTimeout(function () {
-            timeout = 0;
-            return fn.apply(context, args);
-          }, delay);
-        }
-      };
-    }
-
-
-
+    window.addEventListener('scroll', updateActiveSection, { passive: true });
+    window.addEventListener('resize', updateActiveSection);
+    window.addEventListener('load', updateActiveSection, { once: true });
+    document.addEventListener('toggle', updateActiveSection, true);
+    updateActiveSection();
   </script>
-
-
 </body>
 
 </html>

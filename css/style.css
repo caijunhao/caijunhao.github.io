@@ -1,54 +1,229 @@
-body {
-    /*font-family: 'Open Sans';*/
-    scroll-behavior: smooth
+:root {
+  color: #454545;
+  background: #fff;
+  font: 16px/1.5 system-ui, sans-serif;
 }
 
-.menu-list a.is-active {
-    background-color: #4a4a4a;
-    color: rgb(255, 255, 255);
-    font-weight: 600;
+* {
+  box-sizing: border-box;
 }
 
-.details h3{
-    font-weight:600;
-    font-size:1em;
-    color:#000;
+body, figure, h1, h2, p {
+  margin: 0;
 }
 
+a {
+  color: #225fbf;
+  text-decoration: none;
+}
 
-.sticky {
+a:hover {
+  text-decoration: underline;
+}
+
+a:focus-visible, summary:focus-visible {
+  outline: 2px solid #225fbf;
+  outline-offset: 3px;
+}
+
+img {
+  display: block;
+  max-width: 100%;
+  height: auto;
+}
+
+h1, h2 {
+  color: #333;
+  font-size: 1.75rem;
+  line-height: 1.2;
+}
+
+.page {
+  width: calc(100% - 3rem);
+  max-width: 1314px;
+  margin-inline: auto;
+  padding-block: 3rem 1.5rem;
+}
+
+.site-layout {
+  display: grid;
+  gap: 3rem;
+}
+
+.profile-photo {
+  width: 11.6rem;
+  max-width: 100%;
+  margin-top: .375rem;
+}
+
+.profile-photo img {
+  width: 100%;
+  aspect-ratio: 4 / 5;
+  object-fit: cover;
+  object-position: 15% center;
+}
+
+.profile h1 {
+  margin: 1.5rem 0 .875rem;
+}
+
+.social {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 1rem;
+  margin-top: 1.25rem;
+}
+
+.social a {
+  display: inline-flex;
+  color: inherit;
+}
+
+.social a:hover {
+  color: #225fbf;
+}
+
+#sidebar {
+  display: none;
+  max-width: 11.6rem;
+  margin-top: 2rem;
+}
+
+.menu-label {
+  margin-bottom: .75rem;
+  color: #626262;
+  font-size: .8rem;
+  font-weight: 600;
+  letter-spacing: .1em;
+  text-transform: uppercase;
+}
+
+.menu-list {
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.menu-list a {
+  display: block;
+  padding: .4rem .75rem;
+  border-radius: 2px;
+  color: inherit;
+}
+
+.menu-list a:hover {
+  background: #f3f3f3;
+  text-decoration: none;
+}
+
+.menu-list a[aria-current="location"] {
+  background: #454545;
+  color: #fff;
+  font-weight: 600;
+}
+
+.right-panel h2 {
+  margin: 2.5rem 0 1.25rem;
+  overflow-wrap: break-word;
+}
+
+.right-panel h2#intro {
+  margin-top: 0;
+}
+
+.right-panel p + p {
+  margin-top: 1rem;
+}
+
+.right-panel ul {
+  margin: 0;
+  padding-inline-start: 1.5rem;
+}
+
+.entry {
+  display: grid;
+  gap: 1.25rem;
+  margin-bottom: 2rem;
+}
+
+.entry-media figure {
+  width: 90%;
+  margin-inline: auto;
+}
+
+.img-logo {
+  width: 11rem;
+}
+
+.img-logo.shlab-logo {
+  width: 100%;
+  filter: invert(1);
+}
+
+#publications a {
+  display: block;
+  width: fit-content;
+  margin-top: .35rem;
+  font-size: 1.125rem;
+}
+
+.authors {
+  margin-block: .25rem;
+}
+
+.authors summary {
+  width: fit-content;
+  color: #225fbf;
+  cursor: pointer;
+}
+
+.authors p {
+  margin: .25rem 0 .5rem 1rem;
+}
+
+.venue {
+  color: #a62e21;
+}
+
+.site-footer {
+  margin-top: 3rem;
+  padding-top: 1rem;
+  border-top: 1px solid #e6e6e6;
+  text-align: center;
+}
+
+@media (min-width: 769px) {
+  .site-layout {
+    grid-template-columns: minmax(0, 19fr) minmax(0, 81fr);
+    gap: 1.5rem;
+  }
+
+  #sidebar {
+    display: block;
+  }
+
+  .entry {
+    grid-template-columns: minmax(0, 1fr) minmax(0, 3.4fr);
+    align-items: center;
+    column-gap: 2rem;
+    margin-bottom: 2.25rem;
+  }
+
+  .entry-media figure {
+    width: 100%;
+  }
+
+  #publications a {
+    display: inline-block;
+    margin: 0 0 0 1rem;
+    vertical-align: middle;
+  }
+}
+
+@media (min-width: 769px) and (min-height: 800px) {
+  .profile {
     position: sticky;
-    top: 30px;
+    top: 1.875rem;
+  }
 }
-
-.social{
-    /*float: left;*/
-    padding-bottom: 2em;
-    padding-top: 0em;
-    font-size: 1em;
-}
-
-.sidebar{
-    /*float: left;*/
-    padding-bottom: 2em;
-    padding-top: 1em;
-    font-size: 1em;
-}
-
-img.img-logo {
-    height: auto; 
-    width: 11em;
-}
-
-.column.is-3 {
-    margin: auto;
-}
-
-/* https://pytorch.org/assets/brand-guidelines/PyTorch-Brand-Guidelines.pdf */
-.details a:hover, .right-panel a:hover { color: rgb(238, 76, 44); }
-a:active { color: rgb(238, 76, 44) }
-#sidebar a:hover{text-decoration: none;}
-.social a:hover{text-decoration: none; color: #4a4a4a; }
-.social a:hover svg{transform: scale(1.5);}
-.dark{color: #4a4a4a!important;}
-.dark:hover{color: #4a4a4a!important;}
